@@ -96,10 +96,10 @@ L'ordre d'initialisation doit être respecté.
 
  **Annuaire de noms** : `tnameserv` (Run > External Tools, ou ligne de commande).
 
- 
-(images/Capture-1.png)
-(images/Capture-2.png)
+ **Résultat attendue**:
+![Capture 1](images/Capture-1.png)
 
+![Capture 2](images/Capture-2.png)
 
 ---
 
